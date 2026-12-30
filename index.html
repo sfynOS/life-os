@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b0d">
+
+  <title>LIFE OS</title>
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="app">
+
+    <header>
+      <div>
+        <p class="eyebrow">YOUR PERSONAL SPACE</p>
+        <h1>LIFE OS<span>.</span></h1>
+        <p id="today">Your day starts here.</p>
+      </div>
+    </header>
+
+    <main id="main-content">
+
+      <section class="welcome">
+        <p>WELCOME BACK</p>
+        <h2>Build yourself.<br>Every day.</h2>
+      </section>
+
+      <section class="progress-card">
+        <p>TODAY'S PROGRESS</p>
+        <h2 id="progress">0%</h2>
+        <div class="progress-track">
+          <div id="progress-bar"></div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Your workspace</h2>
+
+        <div class="dashboard-grid">
+          <button data-page="habits">Habits</button>
+          <button data-page="academics">Academics</button>
+          <button data-page="fitness">Fitness</button>
+          <button data-page="finance">Finance</button>
+          <button data-page="journal">Journal</button>
+          <button data-page="statistics">Statistics</button>
+          <button data-page="focus">Focus timer</button>
+          <button data-page="calendar">Calendar</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>Today's priorities</h2>
+        <div id="tasks"></div>
+      </section>
+
+    </main>
+
+    <nav class="bottom-nav">
+      <button data-page="home">Home</button>
+      <button data-page="habits">Habits</button>
+      <button data-page="focus">Focus</button>
+      <button data-page="calendar">Calendar</button>
+    </nav>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
